@@ -6,13 +6,13 @@ publico: true
 status: "documentado_parcial"
 origens: ["Fontes/Vault/Vault - RPG - Handoff do cenario para o mestre", "Fontes/Documentos/Diario - Glim Sombrasselva", "Fontes/Confirmacoes/2026-10-29 - Ryld e sessao recente sem gravacao", "Fontes/Confirmacoes/2026-10-30 - Tunel reaberto na sessao sem gravacao", "Fontes/Confirmacoes/2026-10-30 - Aelion e participantes da incursao", "Fontes/Confirmacoes/2026-10-30 - Encontro com Folha-Seca e sucesso dos rangers", "Fontes/Confirmacoes/2026-10-30 - Prazo do ranger e indicacao do tunel pela guarda", "Fontes/Documentos/Preludio de Ryld"]
 aliases: []
-atualizado: "2026-11-10"
+atualizado: "2026-11-30"
 ---
 
 
 # Campanha de Glim
 
-Campanha em andamento, com diários das sessões 1-26 e da [[Sessoes/Glim - Sessao 28 - 2026-11-03|sessão de 03/11/2026, registrada como 28]], além da solo. O diário de Glim é uma perspectiva; as análises distinguem cenas privadas e explicações em off sem atribuir esse conhecimento automaticamente a todos os personagens. As fontes migradas até 26 continuam preservadas em [[Fontes/Vault/Vault - RPG - Handoff do cenario para o mestre|H]] e [[Fontes/Documentos/Diario - Glim Sombrasselva|G]].
+Campanha em andamento, com diários das sessões 1–26, 28–31 e da sessão solo. A [[Sessoes/Indice|ordem da mesa]] distingue a sessão sem gravação dos diários apoiados em gravações recuperadas. O diário de Glim é uma perspectiva, não uma atribuição automática de tudo que foi dito na mesa à personagem. As fontes migradas até 26 continuam preservadas em [[Fontes/Vault/Vault - RPG - Handoff do cenario para o mestre|H]] e [[Fontes/Documentos/Diario - Glim Sombrasselva|G]].
 
 ## Personagens nos registros consolidados
 
@@ -39,9 +39,11 @@ O usuário informou que a sessão mais recente não foi gravada. Nela foi introd
 
 ## Consultar e atualizar
 
-Atualização: Glim, Crave, Okay e Aelion entram no túnel reaberto, encontram um grande ecossistema subterrâneo e uma cidade dos Sarrukh caída da superfície, ocupada por neogi com asabi escravizados e umber hulks. Marcas antigas indicam que um tarrasque provocou o afundamento, sem encontro atual com a criatura. O grupo amplia o reconhecimento e não realiza ataque ou negociação. [[Sessoes/Glim - Sessao 28 - 2026-11-03|Diário de 03/11]]; [[Fontes/Registros/Glim - 2026-11-03 - Leitura e recuperacao|Evidências e limites]].
+Em 03/11, Glim, Crave, Okay e Aelion entram no túnel reaberto, encontram um grande ecossistema subterrâneo e uma cidade dos Sarrukh caída da superfície, ocupada por neogi com asabi escravizados e umber hulks. Marcas antigas indicam que um tarrasque provocou o afundamento, sem encontro atual com a criatura. O grupo amplia o reconhecimento e não realiza ataque ou negociação nessa sessão. [[Sessoes/Glim - Sessao 28 - 2026-11-03|Diário de 03/11]]; [[Fontes/Registros/Glim - 2026-11-03 - Leitura e recuperacao|Evidências e limites]].
 
 A numeração 28 foi confirmada pelo jogador em 10/11, reservando 27 para a sessão sem gravação. Não há data exata ou diário inventado para esse intervalo. A recuperação das cinco trilhas e a segunda transcrição deixam cerca de 12m31s sem áudio entre capturas; não é um salto temporal da campanha. [[Fontes/Registros/Glim - 2026-11-03 - Leitura e recuperacao|Confirmação e fontes]].
+
+As sessões seguintes registram [[Sessoes/Glim - Sessao 29 - 2026-11-10|o contato com os tsochari]], [[Sessoes/Glim - Sessao 30 - 2026-11-17|a queda da defesa principal dos neogi, sem conquista da cidade]], e [[Sessoes/Glim - Sessao 31 - 2026-11-24|o ritual em que Glim se torna Vulto e Lilo, Sombra Superior]]. A numeração 29–31 segue a sequência de gravações conhecidas. Em 24/11 há cerca de dois minutos entre capturas sem áudio disponível.
 
 - [[Sessoes/Indice|Diários por sessão]]
 - [[Fontes/Transcricoes/Indice|Transcrições]]

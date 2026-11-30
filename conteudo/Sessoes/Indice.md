@@ -42,5 +42,9 @@ Diários integrais separados por sessão, na ordem da mesa. Datas da mesa não r
 - Sessão 27 sem gravação: número reservado com confirmação do jogador, sem data exata ou diário fictício. Ver [[Pendencias/Acervo/FT-001 - Sessao recente sem gravacao e novo personagem|FT-001]].
 - [[Sessoes/Glim - Sessao 28 - 2026-11-03|Sessão 28 - 2026-11-03]] - data documentada e número confirmado pelo jogador. [[Fontes/Registros/Glim - 2026-11-03 - Leitura e recuperacao|Recuperação e lacunas]]
 - [[Sessoes/Glim - Sessao 29 - 2026-11-10|Sessão 29 - 2026-11-10]]
+- [[Sessoes/Glim - Sessao 30 - 2026-11-17|Sessão 30 - 2026-11-17]] - áudio recuperado localmente.
+- [[Sessoes/Glim - Sessao 31 - 2026-11-24|Sessão 31 - 2026-11-24]] - duas capturas recuperadas, com cerca de dois minutos sem áudio entre elas.
+
+A numeração 29–31 segue a sequência das gravações após a sessão 28 confirmada.
 
 [[Fontes/Transcricoes/Indice|Transcrições disponíveis]]
